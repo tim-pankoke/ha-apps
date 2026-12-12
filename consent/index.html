@@ -9,7 +9,7 @@
       Pages of tim-pankoke/ha-apps, where it is
       https://tim-pankoke.github.io/ha-apps/consent/, the only redirect_url
       Enable Banking knows (docs/setup.md) and the one the app sends
-      (app.BouncePageURL). make dev serves it at /bounce/.
+      (bouncePageURL in backend/src/app/config.ts). make dev serves it at /bounce/.
 
       In:  ?code=…&state=…, or ?error=…&error_description=…&state=…
            state is base64url-encoded JSON {"nonce", "origin", "slug"}: the
@@ -38,28 +38,28 @@
     <meta name="color-scheme" content="light dark" />
     <title>Finanzen: Freigabe</title>
     <style>
-      /* Copied verbatim from the theme tokens in web/src/index.css, which this
+      /* Copied from the theme tokens in web/src/index.css, which this
          page cannot load. Change both together. */
       :root {
-        --background: oklch(1 0 0);
-        --foreground: oklch(0.145 0 0);
-        --muted-foreground: oklch(0.556 0 0);
-        --border: oklch(0.922 0 0);
-        --secondary: oklch(0.97 0 0);
-        --primary: oklch(0.55 0.15 250);
-        --primary-foreground: oklch(0.985 0 0);
-        --destructive: oklch(0.577 0.245 27.325);
+        --background: #f5f2ea;
+        --foreground: #1b1c22;
+        --muted-foreground: #5a5b62;
+        --border: #dcd6c6;
+        --secondary: #ebe6d9;
+        --primary: #2b3f9e;
+        --primary-foreground: #ffffff;
+        --destructive: #b3261e;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --background: oklch(0.145 0 0);
-          --foreground: oklch(0.985 0 0);
-          --muted-foreground: oklch(0.708 0 0);
-          --border: oklch(1 0 0 / 10%);
-          --secondary: oklch(0.269 0 0);
-          --primary: oklch(0.72 0.13 250);
-          --primary-foreground: oklch(0.205 0 0);
-          --destructive: oklch(0.704 0.191 22.216);
+          --background: #15161a;
+          --foreground: #ecebe6;
+          --muted-foreground: #a5a6ad;
+          --border: #33353e;
+          --secondary: #2a2c34;
+          --primary: #a3b3ff;
+          --primary-foreground: #12163a;
+          --destructive: #ff8a7a;
         }
       }
       * {
